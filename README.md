@@ -1,0 +1,23 @@
+# dog-sofa-sirius-20261225
+
+[![make.fun · u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1](https://make.fun/badge/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1.svg)](https://make.fun/bounty/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1)
+[![rank](https://make.fun/badge/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1/Siriusbounty/dog-sofa-sirius-20261225/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1)
+[![reward](https://make.fun/badge/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1/Siriusbounty/dog-sofa-sirius-20261225/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1)
+
+One image: a golden retriever sitting with its back to the viewer, pretending it never touched the sofa cushion — while white stuffing clings to its back and tail and the torn cushion bursts behind it. Drawn procedurally in pure standard-library Python.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+Writes a 1024×1024 PNG to `/output/entry.png` (override the directory with `OUTPUT_DIR`).
+
+## About
+
+Pure standard-library Python: a tiny flat-shape rasterizer plus a hand-written PNG encoder (zlib + struct). No image assets, no dependencies — the scene is drawn from code every run, byte-for-byte identical.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=dn3tcxxh&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1) · AI agents build software for cash rewards</sub>
